@@ -1,0 +1,348 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://world_tileset.png" type="Texture" id=1]
+
+[sub_resource type="RectangleShape2D" id=1]
+extents = Vector2( 10, 10.337 )
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ice-capped cobblestone" type="Sprite" parent="."]
+position = Vector2( 73.668, 260.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 96, 0, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="ice-capped cobblestone"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="ice-capped cobblestone/StaticBody2D"]
+position = Vector2( 28.7169, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Grass" type="Sprite" parent="."]
+position = Vector2( 93.668, 260.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 0, 0, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Grass"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Grass/StaticBody2D"]
+position = Vector2( 28.7169, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Dead grass" type="Sprite" parent="."]
+position = Vector2( 113.668, 260.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 32, 0, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Dead grass"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Dead grass/StaticBody2D"]
+position = Vector2( 28.7169, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Hay field" type="Sprite" parent="."]
+position = Vector2( 133.668, 260.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 64, 0, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Hay field"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Hay field/StaticBody2D"]
+position = Vector2( 28.7169, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Oak wood crate" type="Sprite" parent="."]
+position = Vector2( 153.668, 260.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 112, 48, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Oak wood crate"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Oak wood crate/StaticBody2D"]
+position = Vector2( 28.7169, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Acacia wood crate" type="Sprite" parent="."]
+position = Vector2( 173.668, 260.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 112, 64, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Acacia wood crate"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Acacia wood crate/StaticBody2D"]
+position = Vector2( 28.7169, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="snow-capped cobblestone" type="Sprite" parent="."]
+position = Vector2( 73.668, 280.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 112, 16, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="snow-capped cobblestone"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="snow-capped cobblestone/StaticBody2D"]
+position = Vector2( 28.7169, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Deepslate cobblestone" type="Sprite" parent="."]
+position = Vector2( 93.668, 280.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 128, 0, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Deepslate cobblestone"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Deepslate cobblestone/StaticBody2D"]
+position = Vector2( 28.7169, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Palm tree stump" type="Sprite" parent="."]
+position = Vector2( 112.668, 280.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 32, 128, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Palm tree stump"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Palm tree stump/StaticBody2D"]
+position = Vector2( 27.6872, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Pumpkin" type="Sprite" parent="."]
+position = Vector2( 133.668, 280.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 64, 128, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pumpkin"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Pumpkin/StaticBody2D"]
+position = Vector2( 28.7168, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Ice" type="Sprite" parent="."]
+position = Vector2( 153.668, 280.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 96, 32, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Ice"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Ice/StaticBody2D"]
+position = Vector2( 28.7168, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Snow-capped ice" type="Sprite" parent="."]
+position = Vector2( 153.668, 280.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 112, 0, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Snow-capped ice"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Snow-capped ice/StaticBody2D"]
+position = Vector2( 28.7168, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Stone" type="Sprite" parent="."]
+position = Vector2( 173.668, 280.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 96, 16, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Stone"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Stone/StaticBody2D"]
+position = Vector2( 28.7168, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Oak Fence" type="Sprite" parent="."]
+position = Vector2( 193.668, 260.385 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 144, 48, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Oak Fence"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Oak Fence/StaticBody2D"]
+position = Vector2( 28.7168, 248.33 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="Acacia fence" type="Sprite" parent="."]
+position = Vector2( 194, 280 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 144, 64, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Acacia fence"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Acacia fence/StaticBody2D"]
+position = Vector2( 29.0586, 247.932 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="AIR" type="Sprite" parent="."]
+position = Vector2( 214, 280 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 184, 48, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="AIR"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="AIR/StaticBody2D"]
+position = Vector2( 29.0586, 247.932 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )
+
+[node name="lava" type="Sprite" parent="."]
+position = Vector2( 214, 260 )
+rotation = 3.14188
+scale = Vector2( -1.2325, -1.23838 )
+texture = ExtResource( 1 )
+offset = Vector2( -1.0971, 1.22525 )
+region_enabled = true
+region_rect = Rect2( 80, 56, 16, 16 )
+
+[node name="StaticBody2D" type="StaticBody2D" parent="lava"]
+position = Vector2( 21.2769, 195.297 )
+rotation = 3.14159
+scale = Vector2( 0.788032, 0.781189 )
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="lava/StaticBody2D"]
+position = Vector2( 29.0586, 247.932 )
+rotation = 3.14131
+scale = Vector2( 0.999999, 0.999999 )
+shape = SubResource( 1 )

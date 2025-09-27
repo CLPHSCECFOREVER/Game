@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Button.gd" type="Script" id=1]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+margin_left = 505.0
+margin_top = 318.0
+margin_right = 545.0
+margin_bottom = 332.0
+size_flags_stretch_ratio = 0.0
+text = "GAME OVER"
+align = 1
+
+[node name="Button" type="Button" parent="."]
+margin_left = 520.0
+margin_top = 342.0
+margin_right = 571.0
+margin_bottom = 362.0
+text = "Home"
+script = ExtResource( 1 )
